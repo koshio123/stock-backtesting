@@ -4,7 +4,6 @@ A Python-based stock trading strategy backtesting environment that allows you to
 
 ## Features
 
-- Simple and intuitive API for implementing trading strategies
 - Historical data analysis and visualization
 - Performance metrics calculation
 - Support for custom indicators and signals
@@ -24,15 +23,18 @@ uv sync
 
 ## Usage
 
-The main entry point is `main.py`. To run the basic example:
+The main entry point is `main.ipynb`, a Jupyter notebook that contains the backtesting implementation and examples. To run the notebook:
 
 ```bash
-python main.py
+jupyter notebook main.ipynb
 ```
 
+Or open the notebook directly in VS Code using the Jupyter extension.
+
 ## Data Sources
-- pandas-datareader
-- Quandl
-- findatapy
-- yFinance
-- investpy
+
+The project primarily uses [yfinance](https://github.com/ranaroussi/yfinance) to fetch historical market data from Yahoo Finance. This provides access to:
+- Stock price data
+- Company information
+- Market indicators
+- Real-time and historical quotes
